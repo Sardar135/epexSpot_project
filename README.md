@@ -1,2 +1,0 @@
-# epexSpot_project
-tests
